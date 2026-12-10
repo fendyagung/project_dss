@@ -1,0 +1,1592 @@
+[
+ {
+  "kecamatan": "Borong",
+  "nama": "Nanga Labang",
+  "c1": 21.42,
+  "c2": 11.34,
+  "c3": 20.0,
+  "c4": 11.34,
+  "c5": 6.14,
+  "c6": 5.51
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Gurung Liwut",
+  "c1": 23.31,
+  "c2": 11.18,
+  "c3": 17.64,
+  "c4": 7.24,
+  "c5": 7.24,
+  "c6": 7.25
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Benteng Riwu",
+  "c1": 23.31,
+  "c2": 11.18,
+  "c3": 17.64,
+  "c4": 7.24,
+  "c5": 7.24,
+  "c6": 7.25
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Ngampang Mas",
+  "c1": 20.31,
+  "c2": 9.77,
+  "c3": 8.66,
+  "c4": 8.19,
+  "c5": 6.45,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Rana Masak",
+  "c1": 19.05,
+  "c2": 9.45,
+  "c3": 14.33,
+  "c4": 6.93,
+  "c5": 6.45,
+  "c6": 10.55
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Benteng Raja",
+  "c1": 18.11,
+  "c2": 9.77,
+  "c3": 10.24,
+  "c4": 6.61,
+  "c5": 4.41,
+  "c6": 10.24
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Golo Lalong",
+  "c1": 20.31,
+  "c2": 6.62,
+  "c3": 12.29,
+  "c4": 6.93,
+  "c5": 7.24,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Golo Kantar",
+  "c1": 23.78,
+  "c2": 10.55,
+  "c3": 16.22,
+  "c4": 8.19,
+  "c5": 6.45,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Poco Rii",
+  "c1": 19.37,
+  "c2": 10.71,
+  "c3": 11.34,
+  "c4": 7.24,
+  "c5": 5.35,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Balus Permai",
+  "c1": 20.63,
+  "c2": 8.98,
+  "c3": 10.4,
+  "c4": 6.93,
+  "c5": 6.3,
+  "c6": 10.24
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Waling",
+  "c1": 20.16,
+  "c2": 10.08,
+  "c3": 15.91,
+  "c4": 8.19,
+  "c5": 7.71,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Golo Leda",
+  "c1": 16.85,
+  "c2": 9.92,
+  "c3": 9.77,
+  "c4": 6.93,
+  "c5": 5.35,
+  "c6": 7.72
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Compang Tenda",
+  "c1": 19.53,
+  "c2": 8.51,
+  "c3": 10.87,
+  "c4": 4.88,
+  "c5": 6.77,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Bangka Kantar",
+  "c1": 20.0,
+  "c2": 9.92,
+  "c3": 10.08,
+  "c4": 5.67,
+  "c5": 6.45,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Borong",
+  "nama": "Compang Ndejing",
+  "c1": 20.63,
+  "c2": 10.71,
+  "c3": 15.91,
+  "c4": 10.08,
+  "c5": 6.45,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Poco Lia",
+  "c1": 20.0,
+  "c2": 10.4,
+  "c3": 14.81,
+  "c4": 7.24,
+  "c5": 6.45,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Pocong",
+  "c1": 21.26,
+  "c2": 11.97,
+  "c3": 12.6,
+  "c4": 6.61,
+  "c5": 5.98,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Lenang",
+  "c1": 17.64,
+  "c2": 11.34,
+  "c3": 13.7,
+  "c4": 7.56,
+  "c5": 6.45,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Melo",
+  "c1": 20.63,
+  "c2": 10.55,
+  "c3": 13.86,
+  "c4": 7.4,
+  "c5": 6.45,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Leong",
+  "c1": 18.74,
+  "c2": 6.46,
+  "c3": 9.29,
+  "c4": 8.5,
+  "c5": 5.19,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Bea Waek",
+  "c1": 21.26,
+  "c2": 10.4,
+  "c3": 14.81,
+  "c4": 7.24,
+  "c5": 6.45,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Golo Lobos",
+  "c1": 20.16,
+  "c2": 10.4,
+  "c3": 18.43,
+  "c4": 9.13,
+  "c5": 7.4,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Bangka Kuleng",
+  "c1": 18.58,
+  "c2": 10.4,
+  "c3": 12.6,
+  "c4": 9.76,
+  "c5": 6.45,
+  "c6": 9.92
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Bangka Pau",
+  "c1": 17.79,
+  "c2": 10.55,
+  "c3": 17.17,
+  "c4": 9.13,
+  "c5": 7.24,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Golo Nderu",
+  "c1": 17.95,
+  "c2": 5.99,
+  "c3": 12.92,
+  "c4": 5.98,
+  "c5": 6.14,
+  "c6": 10.4
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Satar Tesem",
+  "c1": 20.79,
+  "c2": 11.03,
+  "c3": 13.23,
+  "c4": 6.61,
+  "c5": 6.3,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Gurung Turi",
+  "c1": 18.27,
+  "c2": 6.46,
+  "c3": 11.66,
+  "c4": 8.19,
+  "c5": 6.3,
+  "c6": 9.92
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Compang Laho",
+  "c1": 20.63,
+  "c2": 10.08,
+  "c3": 13.39,
+  "c4": 7.56,
+  "c5": 6.3,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Watu Lanur",
+  "c1": 18.9,
+  "c2": 5.99,
+  "c3": 11.18,
+  "c4": 6.77,
+  "c5": 4.72,
+  "c6": 10.24
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Golo Ndari",
+  "c1": 20.79,
+  "c2": 10.71,
+  "c3": 13.7,
+  "c4": 7.56,
+  "c5": 6.3,
+  "c6": 8.03
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Compang Wesang",
+  "c1": 20.79,
+  "c2": 10.87,
+  "c3": 14.96,
+  "c4": 5.35,
+  "c5": 6.45,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Golo Wune",
+  "c1": 20.63,
+  "c2": 10.71,
+  "c3": 13.7,
+  "c4": 7.56,
+  "c5": 6.3,
+  "c6": 8.66
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Lento",
+  "c1": 19.21,
+  "c2": 10.71,
+  "c3": 14.33,
+  "c4": 6.61,
+  "c5": 6.3,
+  "c6": 10.4
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Compang Weluk",
+  "c1": 18.58,
+  "c2": 6.3,
+  "c3": 8.98,
+  "c4": 6.3,
+  "c5": 6.14,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Golo Rengket",
+  "c1": 18.74,
+  "c2": 10.71,
+  "c3": 14.96,
+  "c4": 6.93,
+  "c5": 6.45,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda Selatan",
+  "nama": "Deno",
+  "c1": 22.05,
+  "c2": 10.55,
+  "c3": 15.59,
+  "c4": 6.61,
+  "c5": 6.45,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Tengku Leda",
+  "c1": 20.94,
+  "c2": 11.18,
+  "c3": 13.86,
+  "c4": 6.77,
+  "c5": 5.51,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Tengku Lawar",
+  "c1": 17.95,
+  "c2": 9.92,
+  "c3": 11.5,
+  "c4": 6.61,
+  "c5": 4.41,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Goreng Meni",
+  "c1": 15.59,
+  "c2": 10.24,
+  "c3": 12.44,
+  "c4": 9.76,
+  "c5": 5.51,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Golo Munga",
+  "c1": 19.53,
+  "c2": 9.14,
+  "c3": 11.18,
+  "c4": 5.98,
+  "c5": 5.51,
+  "c6": 8.66
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Golo Rentung",
+  "c1": 20.47,
+  "c2": 6.62,
+  "c3": 10.71,
+  "c4": 8.82,
+  "c5": 5.82,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Golo Lembur",
+  "c1": 19.53,
+  "c2": 9.61,
+  "c3": 12.13,
+  "c4": 4.88,
+  "c5": 3.62,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Compang Necak",
+  "c1": 21.57,
+  "c2": 10.4,
+  "c3": 9.45,
+  "c4": 10.08,
+  "c5": 5.51,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Compang Mekar",
+  "c1": 17.79,
+  "c2": 11.34,
+  "c3": 9.61,
+  "c4": 6.61,
+  "c5": 6.3,
+  "c6": 8.66
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Compang Deru",
+  "c1": 16.53,
+  "c2": 9.29,
+  "c3": 11.34,
+  "c4": 7.87,
+  "c5": 6.14,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Golo Nimbung",
+  "c1": 17.64,
+  "c2": 10.87,
+  "c3": 8.35,
+  "c4": 6.77,
+  "c5": 4.09,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Lamba Keli",
+  "c1": 20.79,
+  "c2": 11.66,
+  "c3": 13.7,
+  "c4": 8.82,
+  "c5": 5.82,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Goreng Meni Utara",
+  "c1": 17.48,
+  "c2": 11.18,
+  "c3": 10.4,
+  "c4": 6.3,
+  "c5": 5.04,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda",
+  "nama": "Golo Paleng",
+  "c1": 17.16,
+  "c2": 10.55,
+  "c3": 9.61,
+  "c4": 7.56,
+  "c5": 4.25,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Sambi Rampas",
+  "nama": "Nanga Mbaur",
+  "c1": 21.73,
+  "c2": 7.09,
+  "c3": 15.59,
+  "c4": 9.13,
+  "c5": 6.14,
+  "c6": 11.18
+ },
+ {
+  "kecamatan": "Sambi Rampas",
+  "nama": "Nanga Mbaling",
+  "c1": 13.23,
+  "c2": 7.56,
+  "c3": 13.86,
+  "c4": 7.24,
+  "c5": 5.82,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Sambi Rampas",
+  "nama": "Lada Mese",
+  "c1": 16.38,
+  "c2": 10.08,
+  "c3": 11.5,
+  "c4": 7.56,
+  "c5": 5.67,
+  "c6": 8.19
+ },
+ {
+  "kecamatan": "Sambi Rampas",
+  "nama": "Nampar Sepang",
+  "c1": 20.94,
+  "c2": 10.4,
+  "c3": 16.22,
+  "c4": 7.56,
+  "c5": 5.51,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Sambi Rampas",
+  "nama": "Kembang Mekar",
+  "c1": 14.33,
+  "c2": 5.67,
+  "c3": 8.82,
+  "c4": 7.71,
+  "c5": 5.19,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Sambi Rampas",
+  "nama": "Wela Lada",
+  "c1": 17.32,
+  "c2": 10.55,
+  "c3": 9.61,
+  "c4": 7.24,
+  "c5": 3.94,
+  "c6": 9.77
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Lengko Namut",
+  "c1": 21.57,
+  "c2": 8.82,
+  "c3": 8.98,
+  "c4": 5.98,
+  "c5": 5.98,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Rana Kulan",
+  "c1": 20.63,
+  "c2": 10.71,
+  "c3": 6.93,
+  "c4": 7.56,
+  "c5": 6.14,
+  "c6": 8.03
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Golo Munde",
+  "c1": 19.37,
+  "c2": 9.77,
+  "c3": 9.45,
+  "c4": 6.61,
+  "c5": 5.67,
+  "c6": 7.56
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Golo Lebo",
+  "c1": 17.32,
+  "c2": 9.92,
+  "c3": 11.5,
+  "c4": 6.93,
+  "c5": 6.14,
+  "c6": 5.67
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Golo Lijun",
+  "c1": 19.68,
+  "c2": 9.14,
+  "c3": 12.29,
+  "c4": 7.24,
+  "c5": 4.25,
+  "c6": 7.25
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Sisir",
+  "c1": 19.21,
+  "c2": 9.92,
+  "c3": 8.82,
+  "c4": 5.98,
+  "c5": 5.51,
+  "c6": 8.19
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Haju Ngendong",
+  "c1": 17.48,
+  "c2": 6.77,
+  "c3": 13.39,
+  "c4": 8.66,
+  "c5": 5.51,
+  "c6": 8.03
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Legur Lai",
+  "c1": 18.11,
+  "c2": 10.24,
+  "c3": 9.29,
+  "c4": 6.3,
+  "c5": 6.14,
+  "c6": 7.72
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Rana Gapang",
+  "c1": 14.8,
+  "c2": 8.98,
+  "c3": 11.03,
+  "c4": 10.23,
+  "c5": 4.09,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Biting",
+  "c1": 19.05,
+  "c2": 9.45,
+  "c3": 7.4,
+  "c4": 9.13,
+  "c5": 5.35,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Compang Soba",
+  "c1": 20.63,
+  "c2": 10.71,
+  "c3": 10.24,
+  "c4": 5.98,
+  "c5": 5.35,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Compang Teo",
+  "c1": 19.53,
+  "c2": 9.77,
+  "c3": 11.03,
+  "c4": 5.98,
+  "c5": 5.67,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Kaju Wangi",
+  "c1": 17.95,
+  "c2": 9.77,
+  "c3": 9.77,
+  "c4": 7.09,
+  "c5": 5.04,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Elar",
+  "nama": "Wae Lokom",
+  "c1": 19.05,
+  "c2": 8.51,
+  "c3": 12.92,
+  "c4": 7.56,
+  "c5": 4.09,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Lembur",
+  "c1": 18.58,
+  "c2": 9.14,
+  "c3": 6.77,
+  "c4": 7.56,
+  "c5": 7.24,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Ruan",
+  "c1": 14.96,
+  "c2": 10.24,
+  "c3": 10.87,
+  "c4": 8.82,
+  "c5": 5.98,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Mbengan",
+  "c1": 18.42,
+  "c2": 8.19,
+  "c3": 9.61,
+  "c4": 5.67,
+  "c5": 6.45,
+  "c6": 10.4
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Rana Kolong",
+  "c1": 17.01,
+  "c2": 9.14,
+  "c3": 15.28,
+  "c4": 6.46,
+  "c5": 6.45,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Gunung",
+  "c1": 21.73,
+  "c2": 8.19,
+  "c3": 8.19,
+  "c4": 8.03,
+  "c5": 4.72,
+  "c6": 8.19
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Komba",
+  "c1": 17.01,
+  "c2": 9.45,
+  "c3": 2.44,
+  "c4": 9.13,
+  "c5": 6.3,
+  "c6": 7.56
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Bamo",
+  "c1": 15.12,
+  "c2": 10.71,
+  "c3": 10.71,
+  "c4": 8.5,
+  "c5": 5.82,
+  "c6": 10.71
+ },
+ {
+  "kecamatan": "Kota Komba",
+  "nama": "Pong Ruan",
+  "c1": 18.9,
+  "c2": 8.51,
+  "c3": 12.44,
+  "c4": 8.03,
+  "c5": 5.98,
+  "c6": 8.19
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Bea Ngencung",
+  "c1": 17.95,
+  "c2": 9.61,
+  "c3": 11.03,
+  "c4": 7.24,
+  "c5": 5.67,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Satar Lahing",
+  "c1": 15.75,
+  "c2": 8.82,
+  "c3": 14.33,
+  "c4": 8.19,
+  "c5": 5.98,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Torok Golo",
+  "c1": 19.21,
+  "c2": 8.19,
+  "c3": 10.4,
+  "c4": 7.24,
+  "c5": 5.19,
+  "c6": 10.55
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Golo Ros",
+  "c1": 16.53,
+  "c2": 8.98,
+  "c3": 15.12,
+  "c4": 5.67,
+  "c5": 5.19,
+  "c6": 10.71
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Rondo Woing",
+  "c1": 20.31,
+  "c2": 7.4,
+  "c3": 10.55,
+  "c4": 7.87,
+  "c5": 6.3,
+  "c6": 10.55
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Sano Lokom",
+  "c1": 19.05,
+  "c2": 9.77,
+  "c3": 10.08,
+  "c4": 8.19,
+  "c5": 5.67,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Golo Loni",
+  "c1": 17.16,
+  "c2": 9.61,
+  "c3": 4.18,
+  "c4": 17.24,
+  "c5": 6.61,
+  "c6": 10.87
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Sita",
+  "c1": 19.37,
+  "c2": 10.87,
+  "c3": 10.08,
+  "c4": 8.82,
+  "c5": 7.24,
+  "c6": 9.77
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Golo Rutuk",
+  "c1": 20.31,
+  "c2": 10.24,
+  "c3": 11.03,
+  "c4": 8.19,
+  "c5": 3.46,
+  "c6": 9.77
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Golo Meleng",
+  "c1": 18.9,
+  "c2": 8.98,
+  "c3": 10.87,
+  "c4": 7.4,
+  "c5": 5.19,
+  "c6": 9.92
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Wae Nggori",
+  "c1": 18.74,
+  "c2": 9.92,
+  "c3": 10.08,
+  "c4": 7.87,
+  "c5": 5.35,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Compang Kantar",
+  "c1": 18.58,
+  "c2": 10.08,
+  "c3": 12.6,
+  "c4": 9.13,
+  "c5": 5.51,
+  "c6": 9.92
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Watu Mori",
+  "c1": 17.64,
+  "c2": 10.4,
+  "c3": 10.08,
+  "c4": 6.61,
+  "c5": 6.45,
+  "c6": 7.4
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Bangka  Kempo",
+  "c1": 21.42,
+  "c2": 10.08,
+  "c3": 8.19,
+  "c4": 8.19,
+  "c5": 5.19,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Compang Teber",
+  "c1": 19.53,
+  "c2": 10.24,
+  "c3": 11.03,
+  "c4": 8.19,
+  "c5": 3.94,
+  "c6": 8.03
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Satar Lenda",
+  "c1": 19.37,
+  "c2": 9.77,
+  "c3": 14.02,
+  "c4": 6.61,
+  "c5": 5.67,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Lidi",
+  "c1": 19.68,
+  "c2": 8.98,
+  "c3": 11.66,
+  "c4": 4.72,
+  "c5": 4.72,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Bangka Masa",
+  "c1": 23.15,
+  "c2": 9.61,
+  "c3": 14.33,
+  "c4": 9.13,
+  "c5": 4.72,
+  "c6": 7.09
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Lalang",
+  "c1": 18.27,
+  "c2": 9.61,
+  "c3": 11.66,
+  "c4": 7.24,
+  "c5": 5.67,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Compang Loni",
+  "c1": 15.9,
+  "c2": 9.45,
+  "c3": 10.71,
+  "c4": 7.87,
+  "c5": 5.35,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Rana Mese",
+  "nama": "Compang Kempo",
+  "c1": 17.95,
+  "c2": 10.24,
+  "c3": 9.14,
+  "c4": 7.87,
+  "c5": 6.3,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Watu Arus",
+  "c1": 17.64,
+  "c2": 8.19,
+  "c3": 11.18,
+  "c4": 5.98,
+  "c5": 6.61,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Arus",
+  "c1": 21.89,
+  "c2": 4.57,
+  "c3": 11.66,
+  "c4": 5.98,
+  "c5": 5.67,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Golo Lero",
+  "c1": 23.15,
+  "c2": 9.29,
+  "c3": 14.33,
+  "c4": 7.56,
+  "c5": 5.82,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Rengkam",
+  "c1": 20.16,
+  "c2": 9.45,
+  "c3": 10.08,
+  "c4": 6.93,
+  "c5": 6.45,
+  "c6": 7.88
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Compang Wunis",
+  "c1": 20.79,
+  "c2": 9.61,
+  "c3": 9.14,
+  "c4": 6.77,
+  "c5": 5.51,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Benteng Rampas",
+  "c1": 20.31,
+  "c2": 9.77,
+  "c3": 8.51,
+  "c4": 7.24,
+  "c5": 4.41,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Ngkiong Dora",
+  "c1": 17.95,
+  "c2": 10.08,
+  "c3": 8.35,
+  "c4": 5.67,
+  "c5": 6.45,
+  "c6": 9.77
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Ulu Wae",
+  "c1": 21.89,
+  "c2": 8.51,
+  "c3": 11.5,
+  "c4": 5.98,
+  "c5": 5.98,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Rende Nao",
+  "c1": 21.1,
+  "c2": 9.45,
+  "c3": 14.49,
+  "c4": 6.61,
+  "c5": 7.08,
+  "c6": 10.55
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Wangkar Weli",
+  "c1": 17.01,
+  "c2": 9.14,
+  "c3": 11.97,
+  "c4": 8.82,
+  "c5": 4.41,
+  "c6": 7.4
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Tango Molas",
+  "c1": 17.16,
+  "c2": 10.08,
+  "c3": 13.23,
+  "c4": 7.87,
+  "c5": 6.3,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Urung Dora",
+  "c1": 20.31,
+  "c2": 7.72,
+  "c3": 10.24,
+  "c4": 5.98,
+  "c5": 4.88,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Compang Raci",
+  "c1": 20.16,
+  "c2": 9.45,
+  "c3": 8.51,
+  "c4": 7.56,
+  "c5": 6.45,
+  "c6": 7.88
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Wejang Mawe",
+  "c1": 20.16,
+  "c2": 8.66,
+  "c3": 8.98,
+  "c4": 5.67,
+  "c5": 5.51,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Bangka Arus",
+  "c1": 17.48,
+  "c2": 9.45,
+  "c3": 13.7,
+  "c4": 6.61,
+  "c5": 7.08,
+  "c6": 6.62
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Colol",
+  "c1": 23.15,
+  "c2": 10.71,
+  "c3": 12.13,
+  "c4": 7.24,
+  "c5": 5.98,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Benteng Wunis",
+  "c1": 20.0,
+  "c2": 9.14,
+  "c3": 10.71,
+  "c4": 6.93,
+  "c5": 5.67,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Lamba Leda Timur",
+  "nama": "Wejang Mali",
+  "c1": 19.68,
+  "c2": 10.55,
+  "c3": 12.13,
+  "c4": 5.98,
+  "c5": 6.14,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Sangan Kalo",
+  "c1": 20.94,
+  "c2": 10.4,
+  "c3": 9.45,
+  "c4": 7.56,
+  "c5": 5.51,
+  "c6": 7.56
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Sipi",
+  "c1": 19.21,
+  "c2": 9.14,
+  "c3": 9.29,
+  "c4": 7.24,
+  "c5": 5.19,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Gising",
+  "c1": 19.05,
+  "c2": 9.92,
+  "c3": 11.34,
+  "c4": 6.3,
+  "c5": 6.77,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Langga Sai",
+  "c1": 23.46,
+  "c2": 5.83,
+  "c3": 9.29,
+  "c4": 6.3,
+  "c5": 5.19,
+  "c6": 8.66
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Teno Mese",
+  "c1": 22.52,
+  "c2": 8.66,
+  "c3": 8.82,
+  "c4": 5.67,
+  "c5": 5.35,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Golo Wuas",
+  "c1": 16.69,
+  "c2": 11.34,
+  "c3": 12.29,
+  "c4": 7.87,
+  "c5": 5.51,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Nanga Meje",
+  "c1": 22.36,
+  "c2": 6.14,
+  "c3": 7.56,
+  "c4": 6.93,
+  "c5": 5.98,
+  "c6": 10.55
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Paan Waru",
+  "c1": 18.27,
+  "c2": 10.08,
+  "c3": 8.98,
+  "c4": 7.56,
+  "c5": 4.88,
+  "c6": 9.61
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Golo Linus",
+  "c1": 20.47,
+  "c2": 8.19,
+  "c3": 8.35,
+  "c4": 7.87,
+  "c5": 5.98,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Benteng Pau",
+  "c1": 21.42,
+  "c2": 8.19,
+  "c3": 9.14,
+  "c4": 6.3,
+  "c5": 5.04,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Wae Rasan",
+  "c1": 18.27,
+  "c2": 9.77,
+  "c3": 11.97,
+  "c4": 7.87,
+  "c5": 4.41,
+  "c6": 9.77
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Mosi Ngaran",
+  "c1": 21.1,
+  "c2": 9.45,
+  "c3": 10.4,
+  "c4": 5.35,
+  "c5": 5.51,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Elar Selatan",
+  "nama": "Nanga Puun",
+  "c1": 18.27,
+  "c2": 9.92,
+  "c3": 11.66,
+  "c4": 8.5,
+  "c5": 5.04,
+  "c6": 7.25
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Golo Tolang",
+  "c1": 24.72,
+  "c2": 11.03,
+  "c3": 15.59,
+  "c4": 8.5,
+  "c5": 5.67,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Mokel",
+  "c1": 14.01,
+  "c2": 8.03,
+  "c3": 16.54,
+  "c4": 7.87,
+  "c5": 5.51,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Paan Leleng",
+  "c1": 18.11,
+  "c2": 10.24,
+  "c3": 12.29,
+  "c4": 5.98,
+  "c5": 6.3,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Rana Mbeling",
+  "c1": 19.37,
+  "c2": 9.92,
+  "c3": 12.44,
+  "c4": 7.24,
+  "c5": 6.14,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Golo Meni",
+  "c1": 21.89,
+  "c2": 11.18,
+  "c3": 18.11,
+  "c4": 7.87,
+  "c5": 6.14,
+  "c6": 10.4
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Golo Nderu",
+  "c1": 20.31,
+  "c2": 10.24,
+  "c3": 10.55,
+  "c4": 7.87,
+  "c5": 5.51,
+  "c6": 7.25
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Golo Ndele",
+  "c1": 15.75,
+  "c2": 9.29,
+  "c3": 11.34,
+  "c4": 7.24,
+  "c5": 7.08,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Rana Mbata",
+  "c1": 18.74,
+  "c2": 6.62,
+  "c3": 12.6,
+  "c4": 7.24,
+  "c5": 5.82,
+  "c6": 7.88
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Mokel Morid",
+  "c1": 21.1,
+  "c2": 6.77,
+  "c3": 10.71,
+  "c4": 7.56,
+  "c5": 6.14,
+  "c6": 8.82
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Watu Pari",
+  "c1": 21.57,
+  "c2": 10.71,
+  "c3": 12.6,
+  "c4": 8.5,
+  "c5": 5.51,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Kota Komba Utara",
+  "nama": "Gunung Baru",
+  "c1": 20.31,
+  "c2": 10.4,
+  "c3": 10.71,
+  "c4": 8.5,
+  "c5": 5.04,
+  "c6": 9.29
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Satar Padut",
+  "c1": 14.64,
+  "c2": 9.14,
+  "c3": 14.33,
+  "c4": 6.61,
+  "c5": 5.51,
+  "c6": 8.51
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Satar Punda",
+  "c1": 16.69,
+  "c2": 9.61,
+  "c3": 10.55,
+  "c4": 7.24,
+  "c5": 4.41,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Nampar Tabang",
+  "c1": 20.16,
+  "c2": 9.14,
+  "c3": 10.71,
+  "c4": 7.87,
+  "c5": 6.14,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Lencur",
+  "c1": 17.16,
+  "c2": 9.92,
+  "c3": 10.08,
+  "c4": 7.24,
+  "c5": 4.41,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Liang Deruk",
+  "c1": 16.85,
+  "c2": 6.62,
+  "c3": 12.44,
+  "c4": 5.35,
+  "c5": 4.41,
+  "c6": 8.35
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Haju Wangi",
+  "c1": 18.42,
+  "c2": 9.92,
+  "c3": 14.02,
+  "c4": 7.87,
+  "c5": 5.19,
+  "c6": 10.71
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Satar Kampas",
+  "c1": 15.27,
+  "c2": 10.4,
+  "c3": 13.07,
+  "c4": 6.3,
+  "c5": 4.41,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Golo Mangung",
+  "c1": 17.01,
+  "c2": 7.88,
+  "c3": 11.97,
+  "c4": 6.93,
+  "c5": 5.19,
+  "c6": 8.98
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Golo Wontong",
+  "c1": 13.07,
+  "c2": 6.77,
+  "c3": 12.13,
+  "c4": 5.98,
+  "c5": 5.35,
+  "c6": 7.56
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Golo Munga Barat",
+  "c1": 20.94,
+  "c2": 9.61,
+  "c3": 11.81,
+  "c4": 7.24,
+  "c5": 4.72,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Lamba Leda Utara",
+  "nama": "Satar Punda Barat",
+  "c1": 14.96,
+  "c2": 10.24,
+  "c3": 12.6,
+  "c4": 6.77,
+  "c5": 5.67,
+  "c6": 9.45
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Buti",
+  "c1": 17.79,
+  "c2": 8.03,
+  "c3": 12.6,
+  "c4": 6.61,
+  "c5": 5.98,
+  "c6": 8.19
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Golo Ngawan",
+  "c1": 17.01,
+  "c2": 9.61,
+  "c3": 9.14,
+  "c4": 5.51,
+  "c5": 6.3,
+  "c6": 11.03
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Satar Nawang",
+  "c1": 24.09,
+  "c2": 11.66,
+  "c3": 16.85,
+  "c4": 6.61,
+  "c5": 5.19,
+  "c6": 8.66
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Rana Mese",
+  "c1": 16.69,
+  "c2": 8.03,
+  "c3": 14.18,
+  "c4": 6.93,
+  "c5": 5.04,
+  "c6": 8.66
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Compang Congkar",
+  "c1": 18.42,
+  "c2": 8.35,
+  "c3": 9.29,
+  "c4": 8.5,
+  "c5": 5.04,
+  "c6": 10.08
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Compang Lawi",
+  "c1": 15.9,
+  "c2": 10.08,
+  "c3": 13.23,
+  "c4": 7.87,
+  "c5": 3.62,
+  "c6": 9.14
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Golo Pari",
+  "c1": 17.79,
+  "c2": 10.4,
+  "c3": 14.65,
+  "c4": 7.87,
+  "c5": 5.82,
+  "c6": 8.19
+ },
+ {
+  "kecamatan": "Congkar",
+  "nama": "Wea",
+  "c1": 16.69,
+  "c2": 9.45,
+  "c3": 12.13,
+  "c4": 6.61,
+  "c5": 6.45,
+  "c6": 9.14
+ }
+]
